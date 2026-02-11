@@ -3,7 +3,7 @@
 This is my personal portfolio website built using HTML and CSS to showcase my skills, projects, and profile as a frontend developer.
 
 ## Live Website
-https://bhavesh451.github.io/portfolio-website/
+https://bhavesh451.github.io/Personal-Portfolio-Website/
 
 ## Features
 
